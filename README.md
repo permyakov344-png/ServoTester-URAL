@@ -6,6 +6,8 @@
 
 ![Обычный режим](docs/images/screen-normal.png)
 
+*Изображения экрана — макеты, отрисованные по координатам и цветам из прошивки (шрифт Arduino_GFX 6×8 на ячейку). На железе выглядит так же.*
+
 ---
 
 ## Что умеет
@@ -82,6 +84,14 @@ arduino-cli upload  --fqbn esp32:esp32:esp32c6 -p COM3 firmware/ServoTester-URAL
 
 Предупреждения про `legacy MCPWM` идут из библиотеки `ESP32Servo` — они безвредны и на работу не влияют.
 
+### 3. Скрипт для Windows
+
+```powershell
+.\flash.ps1
+```
+
+Сам проверит `arduino-cli`, поставит ядро и библиотеки, найдёт плату, соберёт и зальёт. Подробнее — [docs/FLASH.md](docs/FLASH.md).
+
 ## Как пользоваться
 
 ### Обычный режим
@@ -128,6 +138,7 @@ firmware/ServoTester-URAL/ServoTester-URAL.ino   прошивка
 docs/images/                                     макеты экрана и схема
 docs/HISTORY.md                                  история 73 версий
 docs/KNOWN-ISSUES.md                             что не доделано
+flash.ps1                                        сборка и заливка одной командой
 ```
 
 ## Известные ограничения
